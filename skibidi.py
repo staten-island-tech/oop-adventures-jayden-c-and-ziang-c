@@ -6,49 +6,6 @@ class enemies:
         self.ATK = ATK
         self.DEF = DEF
         self.SPE = SPE
-# yukuna = enemies("yukuna", 167,5,5,5)
-    def __init__(self, name, HP, ATK, DEF, SPE):
-        self.name = name
-        self.HP = HP
-        self.ATK = ATK
-        self.DEF = DEF
-        self.SPE = SPE
-    #meguna = enemies("meguna", 267,10,10,10)
-    def __init__(self, name, HP, ATK,DEF,SPE):
-        self.name= name
-        self.HP= HP
-        self.ATK= ATK
-        self.DEF= DEF
-        self.SPE= SPE
-    #heian_sukuna= enemies("heian sukuna", 567, 20,20,20)
-    def __init__(self, name, HP, ATK,DEF,SPE):
-        self.name= name
-        self.HP= HP
-        self.ATK= ATK
-        self.DEF= DEF
-        self.SPE= SPE
-    #freiza= enemies("frieza", 467, 25,20, 25)
-    def __init__(self, name, HP, ATK,DEF,SPE):
-        self.name= name
-        self.HP= HP
-        self.ATK= ATK
-        self.DEF= DEF
-        self.SPE= SPE
-    #jeff= enemies("jeff", 10000,10000,10000,10000)
-    def __init__(self, name, HP, ATK,DEF,SPE):
-        self.name= name
-        self.HP= HP
-        self.ATK= ATK
-        self.DEF= DEF
-        self.SPE= SPE
-    #stewart= enemies("stewart", 15000, 7500,12000, 10000)
-    def __init__(self, name, HP, ATK,DEF,SPE):
-        self.name= name
-        self.HP= HP
-        self.ATK= ATK
-        self.DEF= DEF
-        self.SPE= SPE
-    #bob= enemies("bob", 1200000, 1200000,1200000, 1200000)
 yukuna = enemies("yukuna", 167,5,5,5)
 meguna = enemies("meguna", 267,10,10,10)
 heian_sukuna= enemies("heian sukuna", 567, 20,20,20)
@@ -57,4 +14,6 @@ jeff= enemies("jeff", 10000,10000,10000,10000)
 stewart= enemies("stewart", 15000, 7500,12000, 10000)
 bob= enemies("bob", 1200000, 1200000,1200000, 1200000)
 enemies_list=[yukuna, meguna, heian_sukuna, freiza, jeff, stewart, bob]
+def __str__(self):
+        return f"{self.name} | HP: {self.HP}, ATK: {self.ATK}, DEF: {self.DEF}, SPE: {self.SPE}"
 print (enemies_list)
