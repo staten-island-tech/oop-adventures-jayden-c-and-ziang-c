@@ -1,0 +1,6 @@
+print("Beam: Wake up")
+print("Beam: What is your name")
+print("☆*: .｡. o|o .｡.:*☆")
+print("Ziye: Ziye, where am I, I want to play Ghoul://Re")
+print("Beam: You Want to leave?")
+print("☆*: .｡. o|o .｡.:*☆")
